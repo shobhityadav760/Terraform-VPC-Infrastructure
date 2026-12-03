@@ -1,0 +1,18 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Sensitive configuration
+*.tfvars
+*.tfvars.json
+credentials.tf
+
+# SSH private keys
+*.pem
+vpc
+
+# macOS
+.DS_Store
