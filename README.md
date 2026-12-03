@@ -7,6 +7,7 @@
 [![Apache](https://img.shields.io/badge/Apache-HTTP%20Server-D22128?style=for-the-badge&logo=apache&logoColor=white)](https://httpd.apache.org/)
 [![MariaDB](https://img.shields.io/badge/MariaDB-Database-003545?style=for-the-badge&logo=mariadb&logoColor=white)](https://mariadb.org/)
 
+> **Author:** Shobhit Yadav | [LinkedIn](https://www.linkedin.com/in/raoshobhityadav40)
 > **Want the full step-by-step technical guide?** Read **[DOCUMENT.md](DOCUMENT.md)** for detailed explanations of every AWS resource, Terraform file, and screenshot.
 
 ---
@@ -124,19 +125,19 @@ terraform-vpc-project/
 ├── variable.tf
 ├── version.tf
 │
-├── screenshots/
-│   ├── 01-vpc-dashboard.png
-│   ├── 02-vpc-resource-mapping.png
-│   ├── 03-private-subnet.png
-│   ├── 04-public-subnet.png
-│   ├── 05-internet-gateway.png
-│   ├── 06-nat-gateway.png
-│   ├── 08-ec2-instances.png
-│   ├── aws webserver.png
-│   ├── aws databases server.png
-│   ├── aws databases server security group.png
-│   ├── aws webserver security group.png
-│   └── 09-web-server-website.png
+├── Images/
+│   ├── AWS Console VPC Dashboard.png
+│   ├── AWS EC2 instance.png
+│   ├── AWS VPC Resource mapping.png
+│   ├── AWS VPC public subnet.png
+│   ├── AWS database server sg.png
+│   ├── AWS database server.png
+│   ├── AWS internet gateway.png
+│   ├── AWS nat gateway.png
+│   ├── AWS web server sg.png
+│   ├── AWS web server.png
+│   ├── VPC private Subnet .png
+│   └── Webserver website.png
 │
 ├── README.md
 └── DOCUMENT.md
@@ -150,19 +151,19 @@ Here are a few highlights from the AWS Console and live website (all 12 screensh
 
 ### VPC Resource Mapping
 
-![VPC Resource Mapping](<screenshots/02-vpc-resource-mapping.png>)
+![VPC Resource Mapping](<Images/AWS VPC Resource mapping.png>)
 
 *Shows how `public_sub` connects to `public-rt` and `private_sub` connects to `private-rt` inside `ap-south-1a`.*
 
 ### Running EC2 Instances
 
-![EC2 Instances](<screenshots/08-ec2-instances.png>)
+![EC2 Instances](<Images/AWS EC2 instance.png>)
 
 *Shows both `pub` (with a public DNS address) and `pvt` (with no public address) running and passing health checks.*
 
 ### Live Apache Web Page
 
-![Apache Web Server Website](<screenshots/09-web-server-website.png>)
+![Apache Web Server Website](<Images/Webserver website.png>)
 
 *Opening the web server's public IP in a browser displays `My First Terraform Project`.*
 

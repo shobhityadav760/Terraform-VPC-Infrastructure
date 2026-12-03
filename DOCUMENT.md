@@ -235,67 +235,67 @@ These AWS Console screenshots confirm that every component was created accuratel
 
 ### 14.1 AWS VPC Dashboard
 
-![AWS VPC Dashboard](<screenshots/01-vpc-dashboard.png>)
+![AWS VPC Dashboard](<Images/AWS Console VPC Dashboard.png>)
 
 Shows the VPC (`10.0.0.0/16`) created in the Asia Pacific (Mumbai) `ap-south-1` region in the `Available` state, with DNS hostnames and DNS resolution enabled.
 
 ### 14.2 VPC Resource Mapping
 
-![VPC Resource Mapping](<screenshots/02-vpc-resource-mapping.png>)
+![VPC Resource Mapping](<Images/AWS VPC Resource mapping.png>)
 
 Shows the visual map linking the VPC to `public_sub` and `private_sub` in `ap-south-1a`, along with their connected route tables (`public-rt` and `private-rt`).
 
 ### 14.3 Public Subnet
 
-![Public Subnet](<screenshots/04-public-subnet.png>)
+![Public Subnet](<Images/AWS VPC public subnet.png>)
 
 Confirms `public_sub` (`10.0.1.0/24`) in `ap-south-1a` has **Auto-assign public IPv4 address** set to `Yes` and uses `public-rt`.
 
 ### 14.4 Private Subnet
 
-![Private Subnet](<screenshots/03-private-subnet.png>)
+![Private Subnet](<Images/VPC private Subnet .png>)
 
 Confirms `private_sub` (`10.0.2.0/24`) in `ap-south-1a` has **Auto-assign public IPv4 address** set to `No` and uses `private-rt`.
 
 ### 14.5 Internet Gateway
 
-![Internet Gateway](<screenshots/05-internet-gateway.png>)
+![Internet Gateway](<Images/AWS internet gateway.png>)
 
 Confirms `project-igw` is created and `Attached` to the project VPC.
 
 ### 14.6 NAT Gateway
 
-![NAT Gateway](<screenshots/06-nat-gateway.png>)
+![NAT Gateway](<Images/AWS nat gateway.png>)
 
 Confirms `project-nat` is a `Public` NAT Gateway in the `Available` state, ready to handle outbound traffic from `private_sub`.
 
 ### 14.7 EC2 Instances Overview
 
-![EC2 Instances](<screenshots/08-ec2-instances.png>)
+![EC2 Instances](<Images/AWS EC2 instance.png>)
 
 Shows both `pub` and `pvt` running as `t3.micro` instances in `ap-south-1a` with `3/3 checks passed`. Only `pub` has a Public IPv4 DNS address.
 
 ### 14.8 AWS Web Server Instance Details
 
-![AWS Web Server Instance Details](<screenshots/aws webserver.png>)
+![AWS Web Server Instance Details](<Images/AWS web server.png>)
 
 Confirms the `pub` instance is running inside `public_sub` with both a private IP in `10.0.1.0/24` and an auto-assigned public IPv4 address.
 
 ### 14.9 AWS Database Server Instance Details
 
-![AWS Database Server Instance Details](<screenshots/aws databases server.png>)
+![AWS Database Server Instance Details](<Images/AWS database server.png>)
 
 Confirms the `pvt` instance is running inside `private_sub` with only a private IP in `10.0.2.0/24` and no public IP or public DNS name.
 
 ### 14.10 Web Server Security Group
 
-![Web Server Security Group](<screenshots/aws webserver security group.png>)
+![Web Server Security Group](<Images/AWS web server sg.png>)
 
 Confirms `project-web-sg` allows inbound HTTP (`80`) and SSH (`22`).
 
 ### 14.11 Database Server Security Group
 
-![Database Server Security Group](<screenshots/aws databases server security group.png>)
+![Database Server Security Group](<Images/AWS database server sg.png>)
 
 Confirms `project-database-sg` has a single inbound rule allowing MySQL/MariaDB (`3306`) exclusively from the web Security Group.
 
@@ -305,7 +305,7 @@ Confirms `project-database-sg` has a single inbound rule allowing MySQL/MariaDB 
 
 ### Apache Website Check
 
-![Apache Web Server Website](<screenshots/09-web-server-website.png>)
+![Apache Web Server Website](<Images/Webserver website.png>)
 
 Visiting the public IP address of the `pub` EC2 instance (`http://<public_ip>`) in a browser displays **`My First Terraform Project`**. This confirms that the Internet Gateway, `public-rt`, `project-web-sg` (port `80`), and the Apache `user_data` setup all work together properly.
 
